@@ -9,8 +9,8 @@
 * Разработать **программу и методику испытаний (ПМИ)**.
 
 ## 📂 Артефакты в этой папке
-* 🗺 [Карта пользовательских историй (USM) и выделение MVP (Miro)(https://miro.com/app/board/uXjVHzafxXA=/?share_link_id=947653281758)
-* 🎨 [Интерактивный прототип приложения (Figma)(https://www.figma.com/design/diBcew2s3UhpLV8QqkqIZQ/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-Stets-Home?node-id=4-581&t=sWkPjApsFiCT6YWu-1)
+* 🗺 [Карта пользовательских историй (USM) и выделение MVP (Miro)](https://miro.com/app/board/uXjVHzafxXA=/?share_link_id=947653281758)
+* 🎨 [Интерактивный прототип приложения (Figma)](https://www.figma.com/design/diBcew2s3UhpLV8QqkqIZQ/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-Stets-Home?node-id=4-581&t=sWkPjApsFiCT6YWu-1)
 * 🔄 [Контекстная диаграмма потоков данных (DFD Level 0)](./dfd_context.png)
 * 🔄 [Детализированная диаграмма потоков данных (DFD Level 1)](./dfd_level1.png)
 * 🗄 [Логическая ER-диаграмма (Crow’s Foot)](./erd.png)
